@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4 stories resturant, thamel</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+
+<body>
+    <!--Nav bar-->
+    <nav>
+        <ul>
+     <li><a href="#main" class="main"> Main </a></li>
+     <li><a href="#about" class="about">About</a></li>
+     <li><a href="#special" class="special">Speciality</a></li>
+     <li><a href="#drinks" class="drinks">Drinks</a></li>
+     <li><a href="#menu" class="menu">menu</a></li>
+     <li><a href="#reviews" class="reviews">Reviews</a></li>
+     <li><a href="#booking" class="booking">Booking</a></li>
+     <li><a href="#location" class="location">Location</a></li>
+        </ul>
+    </nav>
+
+    <!-- FIrst page of the website-->
+    <section id="main">
+    <strong>4 Stories, Thamel</strong>
+    <img src="WhatsApp Image 2026-12-10 at 7.34.28 PM.jpeg" alt="ambience">
+    <img src="img1.jpg" alt="vibe">
+    <p>Experience great food, warm hospitality, and a lively atmosphere at 4 Stories. Enjoy a delicious mix of local and international flavours in the heart of Thamel, perfect for family, friends, and good times.</p>
+    <button>More Info</button>
+    </section>
+
+    <!--Description about the resturant and vibe of it-->
+    <section id="about">
+    <p>Step into **4 Stories, Thamel**, where great food meets a lively, welcoming atmosphere! With its fun, casual vibe and vibrant ambience, it's the perfect spot for families with kids, groups of friends, couples, and travellers looking for a relaxed dining experience. Whether you're craving a quick bite, enjoying a family meal, or catching up with friends over delicious food, 4 Stories offers a comfortable, cheerful setting where everyone feels at home. It's not just about the food; it's about making every visit a little more memorable!</p>
+    <img src="WhatsApp Image 2026-12-10 at 7.34.28 PM (1).jpeg">
+    </section>
+
+    <!--Our speciality food items--> 
+<section id="special">
+    <p>Our Speciality</p>
+
+    <div class="dish-container">
+
+        <div class="dish-card" onclick="showDish(this)">
+            <img src="WhatsApp Image 2026-12-10 at 7.34.29 PM (1).jpeg" alt="Sushi">
+            <h3>Sushi</h3>
+            <div class="dish-description">
+                A delicious selection of sushi, prepared with
+                fresh ingredients and beautiful flavours.
+            </div>
+        </div>
+
+        <div class="dish-card" onclick="showDish(this)">
+            <img src="WhatsApp Image 2026-12-10 at 7.34.29 PM (2).jpeg" alt="Steak">
+            <h3>Steak</h3>
+            <div class="dish-description">
+                Juicy, flavourful steak cooked to perfection
+                for a satisfying dining experience.
+            </div>
+        </div>
+
+        <div class="dish-card" onclick="showDish(this)">
+            <img src="WhatsApp Image 2026-12-10 at 7.34.29 PM (3).jpeg" alt="Spaghetti">
+            <h3>Spaghetti</h3>
+            <div class="dish-description">
+                A comforting Italian favourite with delicious
+                flavours in every bite.
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <!--Drinks items-->
+    
+<section id="drinks">
+    <p>Drinks Speciality</p>
+
+    <div class="drink-card">
+        <img src="WhatsApp Image 2026-12-10 at 7.34.30 PM (1).jpeg" alt="Mocktails">
+        <div>
+            <h3>Refreshing Mocktails</h3>
+            <p>Colourful, refreshing and beautifully crafted drinks
+            to brighten up your dining experience.</p>
+        </div>
+    </div>
+
+    <div class="drink-card">
+        <img src="WhatsApp Image 2026-12-10 at 7.34.30 PM.jpeg" alt="Matcha">
+        <div>
+            <h3>Matcha Delight</h3>
+            <p>A smooth and refreshing matcha experience
+            for those who love something different.</p>
+        </div>
+    </div>
+</section>
+
+
+    <!--all menu-->
+<!-- MENU SECTION -->
+<section id="menu">
+
+    <h2>Our Menu</h2>
+    <p class="menu-subtitle">A Little Taste of Happiness</p>
+
+    <div class="menu-display">
+
+        <!-- LEFT SIDE DESIGN -->
+        <div class="menu-side">
+            <div class="side-icon">✿</div>
+
+            <h3>Made with Love</h3>
+
+            <div class="decor-line"></div>
+
+            <p>
+                Fresh ingredients, delicious flavours,
+                and little moments worth remembering.
+            </p>
+
+            <div class="side-decoration">✧</div>
+        </div>
+
+
+        <!-- FLIPPING MENU BOOK -->
+        <div class="book-container">
+
+            <div class="book" id="menuBook">
+
+                <!-- FRONT COVER -->
+                <div class="book-cover">
+                    <div class="cover-content">
+                        <span class="cover-flower">✿</span>
+                        <h2>4 STORIES</h2>
+                        <div class="cover-line"></div>
+                        <p>OUR MENU</p>
+                        <span class="cover-small-text">
+                            FOOD • DRINKS • MEMORIES
+                        </span>
+                        <span class="cover-open">CLICK TO OPEN</span>
+                    </div>
+                </div>
+
+
+                <!-- PAGE 1 -->
+                <div class="book-page">
+                    <img src="WhatsApp Image 2026-12-10 at 7.34.30 PM (2).jpeg"
+                         alt="Restaurant menu page 1">
+                </div>
+
+
+                <!-- PAGE 2 -->
+                <div class="book-page">
+                    <img src="WhatsApp Image 2026-12-10 at 7.34.30 PM (3).jpeg"
+                         alt="Restaurant menu page 2">
+                </div>
+
+
+                <!-- PAGE 3 -->
+                <div class="book-page">
+                    <img src="WhatsApp Image 2026-12-10 at 7.34.34 PM (1).jpeg"
+                         alt="Restaurant menu page 3">
+                </div>
+
+
+                <!-- PAGE 4 -->
+                <div class="book-page">
+                    <img src="WhatsApp Image 2026-12-10 at 7.34.34 PM (2).jpeg"
+                         alt="Restaurant menu page 4">
+                </div>
+
+
+                <!-- PAGE 5 -->
+                <div class="book-page">
+                    <img src="WhatsApp Image 2026-12-10 at 7.34.34 PM.jpeg"
+                         alt="Restaurant menu page 5">
+                </div>
+
+
+                <!-- PAGE 6 -->
+                <div class="book-page">
+                    <img src="WhatsApp Image 2026-12-10 at 7.34.35 PM.jpeg"
+                         alt="Restaurant menu page 6">
+                </div>
+
+
+                <!-- BACK COVER -->
+                <div class="book-back">
+                    <div class="back-content">
+                        <span>✿</span>
+                        <h3>4 STORIES</h3>
+                        <p>Good Food. Good Mood.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT SIDE DESIGN -->
+        <div class="menu-side">
+            <div class="side-icon">♡</div>
+
+            <h3>Explore & Enjoy</h3>
+
+            <div class="decor-line"></div>
+
+            <p>
+                Turn each page and discover something
+                delicious waiting just for you.
+            </p>
+
+            <div class="side-decoration">✧</div>
+        </div>
+
+    </div>
+
+
+    <!-- BOTTOM NOTE -->
+    <p class="menu-bottom-note">
+        <span>✧</span> GOOD FOOD, BEAUTIFUL MOMENTS
+        <span>✧</span>
+    </p>
+
+
+    <!-- BACKGROUND DECORATIONS -->
+    <span class="menu-decoration one">✧</span>
+    <span class="menu-decoration two">✿</span>
+    <span class="menu-decoration three">✧</span>
+
+</section>    
+
+    <!--reviews of customers-->
+    <section id="reviews">
+    <p>𝓡𝓮𝓿𝓲𝓮𝔀 𝓸𝓯 𝓒𝓾𝓼𝓽𝓸𝓶𝓮𝓻𝓼</p>
+    <img src="Screenshot 2026-12-10 194944.png">
+    <img src="Screenshot 2026-12-10 201359.png">
+    <img src="Screenshot 2026-12-10 201506.png">
+    <img src="Screenshot 2026-12-10 201523.png">
+    <img src="Screenshot 2026-12-10 201608.png">
+    <img src="Screenshot 2026-12-10 201639.png">
+    <img src="Screenshot 2026-12-10 201704.png">
+    </section>
+
+    <!-- table booking-->
+     <section id="booking">
+      <p>𝓑𝓸𝓸𝓴 𝓨𝓸𝓾𝓻 𝓣𝓪𝓫𝓵𝓮 𝓝𝓸𝔀!! </p>
+      <img src="table.jpg">
+      <form>
+       <input type="text" name="fullname" placeholder="Enter your name" required>
+
+<input type="tel" name="phone" placeholder="Your phone number" required>
+
+<input type="date" name="date" required>
+
+<input type="time" name="time" required>
+
+<input type="number" name="people" min="1" placeholder="Number of guests" required>
+      </form>
+     </section>
+
+     <!--location map-->
+    
+<section id="location">
+    <h2>Find Us in Thamel</h2>
+
+    <p>Saat Ghumti Marg, Thamel, Kathmandu 44600</p>
+
+    <div class="map-container">
+        <iframe
+            src="https://maps.google.com/maps?q=4%20Stories%20Thamel%20Kathmandu&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            width="100%"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+    </div>
+
+    <a href="https://www.google.com/maps/search/?api=1&query=4+Stories+Thamel+Kathmandu"
+       target="_blank">
+       Get Directions
+    </a>
+</section>
+
+     <!--footer-->
+    <section id="contact">
+    <h2>Come Say Hello!</h2>
+    <p>Call us: 01-51235798</p>
+    <p>Visit us: Saat Ghumti Marg, Thamel, Kathmandu 44600</p>
+</section>
+
+    <!--footer-->
+    <footer>
+    <p>&copy; 2026 4 stories resturant by Jyoti Shrestha. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
